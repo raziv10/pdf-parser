@@ -122,6 +122,7 @@ def extract_metrics_from_page(text: str,source_file: str,page_number: int) -> li
                         "status": "EXTRACTED",
                     }
                 )
+                
                 ## After successful find of the metrics stop it else it will result in duplicate
                 ## Example: Sales_Revenue -> Sales, Revenue it will try to map these 2 as different fileds.
                 ## With break it will stop in the first pattern match which is Sales_Revenue and skip Sales and Revenue.
