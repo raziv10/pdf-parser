@@ -1,0 +1,151 @@
+source_file,company_name,page_number,period,metric_name,matched_label,value,metric_value,unit,currency,confidence,result_snippet,status
+CarbonTrack_Q2_2025.pdf,CarbonTrack Analytics Corp.,1,Q2 2025,ARR,contracted arr,$16.9M,16.9,dollars,USD,0.9,Contracted ARR $16.9M $15.2M,EXTRACTED
+CarbonTrack_Q2_2025.pdf,CarbonTrack Analytics Corp.,1,Q1 2025,ARR,contracted arr,$15.2M,15.2,dollars,USD,0.9,Contracted ARR $16.9M $15.2M,EXTRACTED
+CarbonTrack_Q2_2025.pdf,CarbonTrack Analytics Corp.,1,Q2 2025,Revenue,recognized revenue,$4.1M,4.1,dollars,USD,0.9,Recognized Revenue $4.1M $3.8M,EXTRACTED
+CarbonTrack_Q2_2025.pdf,CarbonTrack Analytics Corp.,1,Q1 2025,Revenue,recognized revenue,$3.8M,3.8,dollars,USD,0.9,Recognized Revenue $4.1M $3.8M,EXTRACTED
+CarbonTrack_Q2_2025.pdf,CarbonTrack Analytics Corp.,1,Q2 2025,Gross Margin,gross margin,73%,73.0,%,,0.9,Gross Margin 73% 72%,EXTRACTED
+CarbonTrack_Q2_2025.pdf,CarbonTrack Analytics Corp.,1,Q1 2025,Gross Margin,gross margin,72%,72.0,%,,0.9,Gross Margin 73% 72%,EXTRACTED
+CarbonTrack_Q2_2025.pdf,CarbonTrack Analytics Corp.,1,Q2 2025,Revenue,net revenue,121%,121.0,%,,0.9,Net Revenue Retention (LTM) 121% 118%,EXTRACTED
+CarbonTrack_Q2_2025.pdf,CarbonTrack Analytics Corp.,1,Q1 2025,Revenue,net revenue,118%,118.0,%,,0.9,Net Revenue Retention (LTM) 121% 118%,EXTRACTED
+CarbonTrack_Q2_2025.pdf,CarbonTrack Analytics Corp.,1,Q2 2025,Headcount,total headcount,78,78.0,,,0.9,Total Headcount 78 72,EXTRACTED
+CarbonTrack_Q2_2025.pdf,CarbonTrack Analytics Corp.,1,Q1 2025,Headcount,total headcount,72,72.0,,,0.9,Total Headcount 78 72,EXTRACTED
+CarbonTrack_Q2_2025.pdf,CarbonTrack Analytics Corp.,1,Q2 2025,Net Burn,monthly net burn,($0.55M),-0.55,dollars,USD,0.9,Monthly Net Burn ($0.55M) ($0.61M),EXTRACTED
+CarbonTrack_Q2_2025.pdf,CarbonTrack Analytics Corp.,1,Q1 2025,Net Burn,monthly net burn,($0.61M),-0.61,dollars,USD,0.9,Monthly Net Burn ($0.55M) ($0.61M),EXTRACTED
+CarbonTrack_Q2_2025.pdf,CarbonTrack Analytics Corp.,1,Q2 2025,Cash Balance,cash balance,$13.8M,13.8,dollars,USD,0.9,Cash Balance $13.8M $14.8M,EXTRACTED
+CarbonTrack_Q2_2025.pdf,CarbonTrack Analytics Corp.,1,Q1 2025,Cash Balance,cash balance,$14.8M,14.8,dollars,USD,0.9,Cash Balance $13.8M $14.8M,EXTRACTED
+NovaCloud_Q2_2024.pdf,NovaCloud Analytics Inc.,1,Q2 2024,Revenue,total billings,$5.8M,5.8,dollars,USD,0.9,Total Billings (USD) $5.8M,EXTRACTED
+NovaCloud_Q2_2024.pdf,NovaCloud Analytics Inc.,1,Q2 2024,ARR,end-of-period arr,$24.1M,24.1,dollars,USD,0.9,End-of-Period ARR $24.1M,EXTRACTED
+NovaCloud_Q2_2024.pdf,NovaCloud Analytics Inc.,1,Q2 2024,Gross Margin,gross margin,74%,74.0,%,,0.9,Gross Margin 74%,EXTRACTED
+NovaCloud_Q2_2024.pdf,NovaCloud Analytics Inc.,1,Q2 2024,Cash Balance,cash balance,$29.5M,29.5,dollars,USD,0.9,Cash Balance $29.5M,EXTRACTED
+NovaCloud_Q2_2024.pdf,NovaCloud Analytics Inc.,1,Q2 2024,Net Burn,monthly net burn,($0.98M),-0.98,dollars,USD,0.9,Monthly Net Burn ($0.98M),EXTRACTED
+NovaCloud_Q2_2024.pdf,NovaCloud Analytics Inc.,1,Q2 2024,Headcount,total headcount,112,112.0,,,0.9,Total Headcount 112,EXTRACTED
+ApexFreight_Q2_2025.pdf,Apex Freight Solutions Inc.,1,Q2 2025,Revenue,recognized revenue,8.6M,8.6,,,0.9,Recognized Revenue (transaction) 8.6M,EXTRACTED
+ApexFreight_Q2_2025.pdf,Apex Freight Solutions Inc.,1,Q2 2025,Revenue,total recognized revenue,9.3M,9.3,,,0.9,Total Recognized Revenue 9.3M,EXTRACTED
+ApexFreight_Q2_2025.pdf,Apex Freight Solutions Inc.,1,Q2 2025,Gross Margin,gross margin,54%,54.0,%,,0.9,Gross Margin 54%,EXTRACTED
+ApexFreight_Q2_2025.pdf,Apex Freight Solutions Inc.,1,Q2 2025,Headcount,total headcount,204,204.0,,,0.9,Total Headcount 204,EXTRACTED
+Portfolio_Snapshot_Q2_2025.pdf,Sagard Portfolio – Q2 2025 Snapshot,1,Q2 2025,Revenue,recognized revenue,$8.4M,8.4,dollars,USD,0.9,Recognized Revenue $8.4M,EXTRACTED
+Portfolio_Snapshot_Q2_2025.pdf,Sagard Portfolio – Q2 2025 Snapshot,1,Q2 2025,ARR,annual recurring revenue,$34.2M,34.2,dollars,USD,0.9,Annual Recurring Revenue $34.2M,EXTRACTED
+Portfolio_Snapshot_Q2_2025.pdf,Sagard Portfolio – Q2 2025 Snapshot,1,Q2 2025,Gross Margin,gross margin,78%,78.0,%,,0.9,Gross Margin 78%,EXTRACTED
+Portfolio_Snapshot_Q2_2025.pdf,Sagard Portfolio – Q2 2025 Snapshot,1,Q2 2025,Cash Balance,cash,$19.6M,19.6,dollars,USD,0.9,Cash $19.6M,EXTRACTED
+Portfolio_Snapshot_Q2_2025.pdf,Sagard Portfolio – Q2 2025 Snapshot,1,Q2 2025,Headcount,fte,142,142.0,,,0.9,FTE 142,EXTRACTED
+Portfolio_Snapshot_Q2_2025.pdf,Sagard Portfolio – Q2 2025 Snapshot,1,Q2 2025,Revenue,recognized revenue,6.8M,6.8,,,0.9,Recognized Revenue 6.8M,EXTRACTED
+Portfolio_Snapshot_Q2_2025.pdf,Sagard Portfolio – Q2 2025 Snapshot,1,Q2 2025,Gross Margin,gross margin,77%,77.0,%,,0.9,Gross Margin 77%,EXTRACTED
+Portfolio_Snapshot_Q2_2025.pdf,Sagard Portfolio – Q2 2025 Snapshot,1,Q2 2025,Headcount,headcount,121,121.0,,,0.9,Headcount 121,EXTRACTED
+Portfolio_Snapshot_Q2_2025.pdf,Sagard Portfolio – Q2 2025 Snapshot,1,Q2 2025,ARR,contracted arr,$22.4M,22.4,dollars,USD,0.9,Contracted ARR $22.4M,EXTRACTED
+Portfolio_Snapshot_Q2_2025.pdf,Sagard Portfolio – Q2 2025 Snapshot,1,Q2 2025,Revenue,quarterly revenue,$5.5M,5.5,dollars,USD,0.9,Quarterly Revenue $5.5M,EXTRACTED
+Portfolio_Snapshot_Q2_2025.pdf,Sagard Portfolio – Q2 2025 Snapshot,1,Q2 2025,Gross Margin,gross margin,76%,76.0,%,,0.9,Gross Margin 76%,EXTRACTED
+Portfolio_Snapshot_Q2_2025.pdf,Sagard Portfolio – Q2 2025 Snapshot,1,Q2 2025,Revenue,net revenue,119%,119.0,%,,0.9,Net Revenue Retention (LTM) 119%,EXTRACTED
+Portfolio_Snapshot_Q2_2025.pdf,Monthly Cash Burn,2,,Net Burn,monthly cash burn,($0.68M),-0.68,dollars,USD,0.9,Monthly Cash Burn ($0.68M),EXTRACTED
+Portfolio_Snapshot_Q2_2025.pdf,Monthly Cash Burn,2,Q2 2025,ARR,arr,$16.9M,16.9,dollars,USD,0.9,ARR $16.9M,EXTRACTED
+Portfolio_Snapshot_Q2_2025.pdf,Monthly Cash Burn,2,Q2 2025,Gross Margin,gross margin,73%,73.0,%,,0.9,Gross Margin 73%,EXTRACTED
+Portfolio_Snapshot_Q2_2025.pdf,Monthly Cash Burn,2,Q2 2025,Revenue,net revenue,121%,121.0,%,,0.9,Net Revenue Retention 121%,EXTRACTED
+Portfolio_Snapshot_Q2_2025.pdf,Monthly Cash Burn,2,Q2 2025,Headcount,headcount,78,78.0,,,0.9,Headcount 78,EXTRACTED
+Portfolio_Snapshot_Q2_2025.pdf,Monthly Cash Burn,2,Q2 2025,Net Burn,net burn,($0.55M),-0.55,dollars,USD,0.9,Net Burn (monthly) ($0.55M),EXTRACTED
+PeopleFlow_Q1_2025.pdf,PeopleFlow HR Systems Ltd.,1,Q1 2025,Revenue,quarterly revenue,4.7M,4.7,,,0.9,Quarterly Revenue 4.7M,EXTRACTED
+PeopleFlow_Q1_2025.pdf,PeopleFlow HR Systems Ltd.,1,Q1 2025,ARR,subscription arr,19.8M,19.8,,,0.9,Subscription ARR (end of period) 19.8M,EXTRACTED
+PeopleFlow_Q1_2025.pdf,PeopleFlow HR Systems Ltd.,1,Q1 2025,Gross Margin,gross margin,74%,74.0,%,,0.9,Gross Margin 74%,EXTRACTED
+PeopleFlow_Q1_2025.pdf,PeopleFlow HR Systems Ltd.,1,Q1 2025,Headcount,total headcount,92,92.0,,,0.9,Total Headcount 92,EXTRACTED
+LendBridge_Q4_2024.pdf,LendBridge Capital Corp.,1,Q4 2024,Revenue,recognized revenue,$11.4M,11.4,dollars,USD,0.9,Recognized Revenue $11.4M,EXTRACTED
+LendBridge_Q4_2024.pdf,LendBridge Capital Corp.,1,Q4 2024,Gross Margin,gross margin,60%,60.0,%,,0.9,Gross Margin 60%,EXTRACTED
+LendBridge_Q4_2024.pdf,LendBridge Capital Corp.,1,Q4 2024,Headcount,total headcount,175,175.0,,,0.9,Total Headcount 175,EXTRACTED
+NovaCloud_Q1_2025.pdf,NovaCloud Analytics Inc.,1,Q1 2025,Revenue,recognized revenue,$7.9M,7.9,dollars,USD,0.9,Recognized Revenue (USD) $7.9M,EXTRACTED
+NovaCloud_Q1_2025.pdf,NovaCloud Analytics Inc.,1,Q1 2025,ARR,end-of-period arr,$31.6M,31.6,dollars,USD,0.9,End-of-Period ARR $31.6M,EXTRACTED
+NovaCloud_Q1_2025.pdf,NovaCloud Analytics Inc.,1,Q1 2025,Gross Margin,gross margin,77%,77.0,%,,0.9,Gross Margin 77%,EXTRACTED
+NovaCloud_Q1_2025.pdf,NovaCloud Analytics Inc.,1,Q1 2025,ARR,arr,$234k,234.0,dollars,USD,0.9,ARR per Full-Time Employee $234k,EXTRACTED
+NovaCloud_Q1_2025.pdf,NovaCloud Analytics Inc.,1,Q1 2025,Cash Balance,cash balance,$21.3M,21.3,dollars,USD,0.9,Cash Balance $21.3M,EXTRACTED
+NovaCloud_Q1_2025.pdf,NovaCloud Analytics Inc.,1,Q1 2025,Net Burn,monthly net burn,($0.82M),-0.82,dollars,USD,0.9,Monthly Net Burn ($0.82M),EXTRACTED
+NovaCloud_Q1_2025.pdf,NovaCloud Analytics Inc.,1,Q1 2025,Headcount,total headcount,135,135.0,,,0.9,Total Headcount 135,EXTRACTED
+LendBridge_Q1_2025.pdf,LendBridge Capital Corp.,1,Q1 2025,Revenue,recognized revenue,$12.1M,12.1,dollars,USD,0.9,Recognized Revenue $12.1M,EXTRACTED
+LendBridge_Q1_2025.pdf,LendBridge Capital Corp.,1,Q1 2025,Gross Margin,gross margin,61%,61.0,%,,0.9,Gross Margin 61%,EXTRACTED
+LendBridge_Q1_2025.pdf,LendBridge Capital Corp.,1,Q1 2025,Headcount,total headcount,182,182.0,,,0.9,Total Headcount 182,EXTRACTED
+MediSight_Q2_2025.pdf,MediSight Data Platform Inc.,1,Q2 2025,Revenue,recognized revenue,6.8M,6.8,,,0.9,Recognized Revenue 6.8M,EXTRACTED
+MediSight_Q2_2025.pdf,MediSight Data Platform Inc.,1,Q2 2025,Gross Margin,gross margin,77%,77.0,%,,0.9,Gross Margin 77%,EXTRACTED
+MediSight_Q2_2025.pdf,MediSight Data Platform Inc.,1,Q2 2025,ARR,contracted arr,27.9M,27.9,,,0.9,Contracted ARR (end of period) 27.9M,EXTRACTED
+MediSight_Q2_2025.pdf,MediSight Data Platform Inc.,1,Q2 2025,ARR,arr,31%,31.0,%,,0.9,ARR Growth (YoY) 31%,EXTRACTED
+MediSight_Q2_2025.pdf,MediSight Data Platform Inc.,1,Q2 2025,Headcount,total headcount,121,121.0,,,0.9,Total Headcount 121,EXTRACTED
+TalentVault_Q2_2025.pdf,TalentVault Inc.,1,Q2 2025,ARR,contracted arr,$22.4M,22.4,dollars,USD,0.9,Contracted ARR $22.4M $20.8M,EXTRACTED
+TalentVault_Q2_2025.pdf,TalentVault Inc.,1,Q1 2025,ARR,contracted arr,$20.8M,20.8,dollars,USD,0.9,Contracted ARR $22.4M $20.8M,EXTRACTED
+TalentVault_Q2_2025.pdf,TalentVault Inc.,1,Q2 2025,Revenue,quarterly revenue,$5.5M,5.5,dollars,USD,0.9,Quarterly Revenue (recognized) $5.5M $5.1M,EXTRACTED
+TalentVault_Q2_2025.pdf,TalentVault Inc.,1,Q1 2025,Revenue,quarterly revenue,$5.1M,5.1,dollars,USD,0.9,Quarterly Revenue (recognized) $5.5M $5.1M,EXTRACTED
+TalentVault_Q2_2025.pdf,TalentVault Inc.,1,Q2 2025,Gross Margin,gross margin,76%,76.0,%,,0.9,Gross Margin 76% 75%,EXTRACTED
+TalentVault_Q2_2025.pdf,TalentVault Inc.,1,Q1 2025,Gross Margin,gross margin,75%,75.0,%,,0.9,Gross Margin 76% 75%,EXTRACTED
+TalentVault_Q2_2025.pdf,TalentVault Inc.,1,Q2 2025,Revenue,net revenue,119%,119.0,%,,0.9,Net Revenue Retention (LTM) 119% 116%,EXTRACTED
+TalentVault_Q2_2025.pdf,TalentVault Inc.,1,Q1 2025,Revenue,net revenue,116%,116.0,%,,0.9,Net Revenue Retention (LTM) 119% 116%,EXTRACTED
+TalentVault_Q2_2025.pdf,TalentVault Inc.,1,Q2 2025,Headcount,total headcount,103,103.0,,,0.9,Total Headcount 103 97,EXTRACTED
+TalentVault_Q2_2025.pdf,TalentVault Inc.,1,Q1 2025,Headcount,total headcount,97,97.0,,,0.9,Total Headcount 103 97,EXTRACTED
+TalentVault_Q2_2025.pdf,TalentVault Inc.,1,Q2 2025,Net Burn,monthly net burn,($0.68M),-0.68,dollars,USD,0.9,Monthly Net Burn ($0.68M) ($0.74M),EXTRACTED
+TalentVault_Q2_2025.pdf,TalentVault Inc.,1,Q1 2025,Net Burn,monthly net burn,($0.74M),-0.74,dollars,USD,0.9,Monthly Net Burn ($0.68M) ($0.74M),EXTRACTED
+TalentVault_Q2_2025.pdf,TalentVault Inc.,1,Q2 2025,Cash Balance,cash balance,$17.9M,17.9,dollars,USD,0.9,Cash Balance $17.9M $19.0M,EXTRACTED
+TalentVault_Q2_2025.pdf,TalentVault Inc.,1,Q1 2025,Cash Balance,cash balance,$19.0M,19.0,dollars,USD,0.9,Cash Balance $17.9M $19.0M,EXTRACTED
+FleetLink_Q4_2024.pdf,FleetLink Logistics Network,1,Q4 2024,Revenue,platform revenue,9.0M,9.0,,,0.9,Platform Revenue (recognized) 9.0M,EXTRACTED
+FleetLink_Q4_2024.pdf,FleetLink Logistics Network,1,Q4 2024,Gross Margin,gross margin,51%,51.0,%,,0.9,Gross Margin 51%,EXTRACTED
+FleetLink_Q4_2024.pdf,FleetLink Logistics Network,1,Q4 2024,Headcount,total headcount,196,196.0,,,0.9,Total Headcount 196,EXTRACTED
+ConstructIQ_Q2_2025.pdf,ConstructIQ Solutions Inc.,1,Q2 2025,ARR,annual recurring revenue,$18.6M,18.6,dollars,USD,0.9,Annual Recurring Revenue $18.6M $17.1M,EXTRACTED
+ConstructIQ_Q2_2025.pdf,ConstructIQ Solutions Inc.,1,Q1 2025,ARR,annual recurring revenue,$17.1M,17.1,dollars,USD,0.9,Annual Recurring Revenue $18.6M $17.1M,EXTRACTED
+ConstructIQ_Q2_2025.pdf,ConstructIQ Solutions Inc.,1,Q2 2025,Gross Margin,gross margin,71%,71.0,%,,0.9,Gross Margin 71% 70%,EXTRACTED
+ConstructIQ_Q2_2025.pdf,ConstructIQ Solutions Inc.,1,Q1 2025,Gross Margin,gross margin,70%,70.0,%,,0.9,Gross Margin 71% 70%,EXTRACTED
+ConstructIQ_Q2_2025.pdf,ConstructIQ Solutions Inc.,1,Q2 2025,Revenue,net revenue,112%,112.0,%,,0.9,Net Revenue Retention (LTM) 112% 110%,EXTRACTED
+ConstructIQ_Q2_2025.pdf,ConstructIQ Solutions Inc.,1,Q1 2025,Revenue,net revenue,110%,110.0,%,,0.9,Net Revenue Retention (LTM) 112% 110%,EXTRACTED
+ConstructIQ_Q2_2025.pdf,ConstructIQ Solutions Inc.,1,Q2 2025,Headcount,total headcount,89,89.0,,,0.9,Total Headcount 89 84,EXTRACTED
+ConstructIQ_Q2_2025.pdf,ConstructIQ Solutions Inc.,1,Q1 2025,Headcount,total headcount,84,84.0,,,0.9,Total Headcount 89 84,EXTRACTED
+ConstructIQ_Q2_2025.pdf,ConstructIQ Solutions Inc.,1,Q2 2025,Cash Balance,cash & equivalents,$11.2M,11.2,dollars,USD,0.9,Cash & Equivalents $11.2M $12.1M,EXTRACTED
+ConstructIQ_Q2_2025.pdf,ConstructIQ Solutions Inc.,1,Q1 2025,Cash Balance,cash & equivalents,$12.1M,12.1,dollars,USD,0.9,Cash & Equivalents $11.2M $12.1M,EXTRACTED
+ConstructIQ_Q2_2025.pdf,ConstructIQ Solutions Inc.,1,Q2 2025,Net Burn,quarterly net burn,($0.91M),-0.91,dollars,USD,0.9,Quarterly Net Burn ($0.91M) ($0.97M),EXTRACTED
+ConstructIQ_Q2_2025.pdf,ConstructIQ Solutions Inc.,1,Q1 2025,Net Burn,quarterly net burn,($0.97M),-0.97,dollars,USD,0.9,Quarterly Net Burn ($0.91M) ($0.97M),EXTRACTED
+PeopleFlow_Q2_2025.pdf,PeopleFlow HR Systems Ltd.,1,Q2 2025,Revenue,quarterly revenue,5.1M,5.1,,,0.9,Quarterly Revenue 5.1M,EXTRACTED
+PeopleFlow_Q2_2025.pdf,PeopleFlow HR Systems Ltd.,1,Q2 2025,ARR,subscription arr,21.4M,21.4,,,0.9,Subscription ARR (end of period) 21.4M,EXTRACTED
+PeopleFlow_Q2_2025.pdf,PeopleFlow HR Systems Ltd.,1,Q2 2025,Headcount,total headcount,96,96.0,,,0.9,Total Headcount 96,EXTRACTED
+NovaCloud_Q4_2024.pdf,NovaCloud Analytics Inc.,1,Q4 2024,Revenue,net revenue,$7.2M,7.2,dollars,USD,0.9,Net Revenue (USD) $7.2M,EXTRACTED
+NovaCloud_Q4_2024.pdf,NovaCloud Analytics Inc.,1,Q4 2024,ARR,end-of-period arr,$29.1M,29.1,dollars,USD,0.9,End-of-Period ARR $29.1M,EXTRACTED
+NovaCloud_Q4_2024.pdf,NovaCloud Analytics Inc.,1,Q4 2024,Cash Balance,cash balance,$24.0M,24.0,dollars,USD,0.9,Cash Balance $24.0M,EXTRACTED
+NovaCloud_Q4_2024.pdf,NovaCloud Analytics Inc.,1,Q4 2024,Net Burn,monthly net burn,($0.88M),-0.88,dollars,USD,0.9,Monthly Net Burn ($0.88M),EXTRACTED
+NovaCloud_Q4_2024.pdf,NovaCloud Analytics Inc.,1,Q4 2024,Headcount,total headcount,128,128.0,,,0.9,Total Headcount 128,EXTRACTED
+NovaCloud_Q2_2025.pdf,NovaCloud Analytics Inc.,1,Q2 2025,Revenue,recognized revenue,$8.4M,8.4,dollars,USD,0.9,Recognized Revenue (USD) $8.4M,EXTRACTED
+NovaCloud_Q2_2025.pdf,NovaCloud Analytics Inc.,1,Q2 2025,ARR,arr,$34.2M,34.2,dollars,USD,0.9,ARR (End of Period) $34.2M,EXTRACTED
+NovaCloud_Q2_2025.pdf,NovaCloud Analytics Inc.,1,Q2 2025,Gross Margin,gross margin,78%,78.0,%,,0.9,Gross Margin 78%,EXTRACTED
+NovaCloud_Q2_2025.pdf,NovaCloud Analytics Inc.,1,Q2 2025,ARR,arr,$241k,241.0,dollars,USD,0.9,ARR per Full-Time Employee $241k,EXTRACTED
+NovaCloud_Q2_2025.pdf,NovaCloud Analytics Inc.,1,Q2 2025,Cash Balance,cash balance,$19.6M,19.6,dollars,USD,0.9,Cash Balance $19.6M,EXTRACTED
+NovaCloud_Q2_2025.pdf,NovaCloud Analytics Inc.,1,Q2 2025,Net Burn,monthly net burn,($0.75M),-0.75,dollars,USD,0.9,Monthly Net Burn ($0.75M),EXTRACTED
+NovaCloud_Q2_2025.pdf,NovaCloud Analytics Inc.,1,Q2 2025,Headcount,total headcount,142,142.0,,,0.9,Total Headcount 142,EXTRACTED
+LendBridge_Q3_2024.pdf,LendBridge Capital Corp.,1,Q3 2024,Revenue,recognized revenue,$10.8M,10.8,dollars,USD,0.9,Recognized Revenue $10.8M,EXTRACTED
+LendBridge_Q3_2024.pdf,LendBridge Capital Corp.,1,Q3 2024,Gross Margin,gross margin,59%,59.0,%,,0.9,Gross Margin 59%,EXTRACTED
+LendBridge_Q3_2024.pdf,LendBridge Capital Corp.,1,Q3 2024,Headcount,total headcount,169,169.0,,,0.9,Total Headcount 169,EXTRACTED
+LendBridge_Q2_2024.pdf,LendBridge Capital Corp.,1,Q2 2024,Revenue,recognized revenue,$10.1M,10.1,dollars,USD,0.9,Recognized Revenue $10.1M,EXTRACTED
+LendBridge_Q2_2024.pdf,LendBridge Capital Corp.,1,Q2 2024,Gross Margin,gross margin,58%,58.0,%,,0.9,Gross Margin 58%,EXTRACTED
+LendBridge_Q2_2024.pdf,LendBridge Capital Corp.,1,Q2 2024,Headcount,total headcount,162,162.0,,,0.9,Total Headcount 162,EXTRACTED
+ClearPay_Q2_2025.pdf,ClearPay Technologies Ltd.,1,Q2 2025,Revenue,net revenue,$14.8M,14.8,dollars,USD,0.9,Net Revenue (take-rate based) $14.8M $13.5M,EXTRACTED
+ClearPay_Q2_2025.pdf,ClearPay Technologies Ltd.,1,Q1 2025,Revenue,net revenue,$13.5M,13.5,dollars,USD,0.9,Net Revenue (take-rate based) $14.8M $13.5M,EXTRACTED
+ClearPay_Q2_2025.pdf,ClearPay Technologies Ltd.,1,Q2 2025,Revenue,total recognized revenue,$17.3M,17.3,dollars,USD,0.9,Total Recognized Revenue $17.3M $16.1M,EXTRACTED
+ClearPay_Q2_2025.pdf,ClearPay Technologies Ltd.,1,Q1 2025,Revenue,total recognized revenue,$16.1M,16.1,dollars,USD,0.9,Total Recognized Revenue $17.3M $16.1M,EXTRACTED
+ClearPay_Q2_2025.pdf,ClearPay Technologies Ltd.,1,Q2 2025,Gross Margin,gross margin,67%,67.0,%,,0.9,Gross Margin 67% 66%,EXTRACTED
+ClearPay_Q2_2025.pdf,ClearPay Technologies Ltd.,1,Q1 2025,Gross Margin,gross margin,66%,66.0,%,,0.9,Gross Margin 67% 66%,EXTRACTED
+ClearPay_Q2_2025.pdf,ClearPay Technologies Ltd.,1,Q2 2025,Headcount,total headcount,211,211.0,,,0.9,Total Headcount 211 203,EXTRACTED
+ClearPay_Q2_2025.pdf,ClearPay Technologies Ltd.,1,Q1 2025,Headcount,total headcount,203,203.0,,,0.9,Total Headcount 211 203,EXTRACTED
+ClearPay_Q2_2025.pdf,ClearPay Technologies Ltd.,1,Q2 2025,Cash Balance,cash & restricted cash,$38.4M,38.4,dollars,USD,0.9,Cash & Restricted Cash $38.4M $40.1M,EXTRACTED
+ClearPay_Q2_2025.pdf,ClearPay Technologies Ltd.,1,Q1 2025,Cash Balance,cash & restricted cash,$40.1M,40.1,dollars,USD,0.9,Cash & Restricted Cash $38.4M $40.1M,EXTRACTED
+LendBridge_Q2_2025.pdf,LendBridge Capital Corp.,1,Q2 2025,Revenue,recognized revenue,$12.7M,12.7,dollars,USD,0.9,Recognized Revenue $12.7M,EXTRACTED
+LendBridge_Q2_2025.pdf,LendBridge Capital Corp.,1,Q2 2025,Gross Margin,gross margin,62%,62.0,%,,0.9,Gross Margin 62%,EXTRACTED
+LendBridge_Q2_2025.pdf,LendBridge Capital Corp.,1,Q2 2025,Headcount,total headcount,188,188.0,,,0.9,Total Headcount 188,EXTRACTED
+PeopleFlow_Q4_2024.pdf,PeopleFlow HR Systems Ltd.,1,Q4 2024,Revenue,quarterly revenue,4.4M,4.4,,,0.9,Quarterly Revenue 4.4M,EXTRACTED
+PeopleFlow_Q4_2024.pdf,PeopleFlow HR Systems Ltd.,1,Q4 2024,ARR,subscription arr,18.3M,18.3,,,0.9,Subscription ARR (end of period) 18.3M,EXTRACTED
+PeopleFlow_Q4_2024.pdf,PeopleFlow HR Systems Ltd.,1,Q4 2024,Gross Margin,gross margin,74%,74.0,%,,0.9,Gross Margin 74%,EXTRACTED
+PeopleFlow_Q4_2024.pdf,PeopleFlow HR Systems Ltd.,1,Q4 2024,Headcount,total headcount,88,88.0,,,0.9,Total Headcount 88,EXTRACTED
+NovaCloud_Q3_2024.pdf,NovaCloud Analytics Inc.,1,Q3 2024,Revenue,recognized revenue,$6.5M,6.5,dollars,USD,0.9,Recognized Revenue (USD) $6.5M,EXTRACTED
+NovaCloud_Q3_2024.pdf,NovaCloud Analytics Inc.,1,Q3 2024,ARR,end-of-period arr,$26.8M,26.8,dollars,USD,0.9,End-of-Period ARR $26.8M,EXTRACTED
+NovaCloud_Q3_2024.pdf,NovaCloud Analytics Inc.,1,Q3 2024,Gross Margin,gross margin,75%,75.0,%,,0.9,Gross Margin 75%,EXTRACTED
+NovaCloud_Q3_2024.pdf,NovaCloud Analytics Inc.,1,Q3 2024,Cash Balance,cash balance,$26.6M,26.6,dollars,USD,0.9,Cash Balance $26.6M,EXTRACTED
+NovaCloud_Q3_2024.pdf,NovaCloud Analytics Inc.,1,Q3 2024,Net Burn,monthly net burn,($0.95M),-0.95,dollars,USD,0.9,Monthly Net Burn ($0.95M),EXTRACTED
+NovaCloud_Q3_2024.pdf,NovaCloud Analytics Inc.,1,Q3 2024,Headcount,total headcount,120,120.0,,,0.9,Total Headcount 120,EXTRACTED
+MediSight_Q4_2024.pdf,MediSight Data Platform Inc.,1,Q4 2024,Revenue,recognized revenue,6.1M,6.1,,,0.9,Recognized Revenue 6.1M,EXTRACTED
+MediSight_Q4_2024.pdf,MediSight Data Platform Inc.,1,Q4 2024,Gross Margin,gross margin,75%,75.0,%,,0.9,Gross Margin 75%,EXTRACTED
+MediSight_Q4_2024.pdf,MediSight Data Platform Inc.,1,Q4 2024,ARR,contracted arr,24.5M,24.5,,,0.9,Contracted ARR (end of period) 24.5M,EXTRACTED
+MediSight_Q4_2024.pdf,MediSight Data Platform Inc.,1,Q4 2024,ARR,arr,38%,38.0,%,,0.9,ARR Growth (YoY) 38%,EXTRACTED
+MediSight_Q4_2024.pdf,MediSight Data Platform Inc.,1,Q4 2024,ARR,arr,82%,82.0,%,,0.9,ARR from Existing Accounts 82%,EXTRACTED
+MediSight_Q4_2024.pdf,MediSight Data Platform Inc.,1,Q4 2024,Headcount,total headcount,108,108.0,,,0.9,Total Headcount 108,EXTRACTED
+MediSight_Q1_2025.pdf,MediSight Data Platform Inc.,1,"Quarter ended Mar 31, 2025",Revenue,recognized revenue,6.3M,6.3,,,0.9,Recognized Revenue 6.3M,EXTRACTED
+MediSight_Q1_2025.pdf,MediSight Data Platform Inc.,1,"Quarter ended Mar 31, 2025",Gross Margin,gross margin,76%,76.0,%,,0.9,Gross Margin 76%,EXTRACTED
+MediSight_Q1_2025.pdf,MediSight Data Platform Inc.,1,"Quarter ended Mar 31, 2025",ARR,contracted annual recurring revenue,26.1M,26.1,,,0.9,Contracted Annual Recurring Revenue 26.1M,EXTRACTED
+MediSight_Q1_2025.pdf,MediSight Data Platform Inc.,1,"Quarter ended Mar 31, 2025",ARR,arr,34%,34.0,%,,0.9,ARR Growth (YoY) 34%,EXTRACTED
+MediSight_Q1_2025.pdf,MediSight Data Platform Inc.,1,"Quarter ended Mar 31, 2025",ARR,arr,85%,85.0,%,,0.9,ARR from Existing Accounts 85%,EXTRACTED
+FleetLink_Q1_2025.pdf,FleetLink Logistics Network,1,Q1 2025,Revenue,gross transaction revenue,8.9M,8.9,,,0.9,Gross Transaction Revenue 8.9M,EXTRACTED
+FleetLink_Q1_2025.pdf,FleetLink Logistics Network,1,Q1 2025,Gross Margin,gross margin,52%,52.0,%,,0.9,Gross Margin 52%,EXTRACTED
