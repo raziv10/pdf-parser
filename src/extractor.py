@@ -4,7 +4,7 @@ from typing import Optional, Tuple
 from config_loader import load_metric_config
 from normalize import normalize_metric_value
 
-
+## Lookup to check the metrics in the table
 CUSTOM_LOOKUP = re.compile(
     r"""
     \(?                    # optional opening parenthesis
@@ -23,8 +23,8 @@ CUSTOM_LOOKUP = re.compile(
     re.VERBOSE | re.IGNORECASE,
 )
 
-
-VALUE_ONLY_LOOKUP = re.compile(
+## Lookup to Skip if the metrics are present in the comment/remarks section
+METRICS_ONLY_LOOKUP = re.compile(
     r"""
     ^\s*
     \(?
@@ -174,7 +174,7 @@ def is_value_only_line(line: str) -> bool:
     if re.fullmatch(r"\(\d+\)", cleaned_line):
         return False
 
-    return VALUE_ONLY_LOOKUP.fullmatch(cleaned_line) is not None
+    return METRICS_ONLY_LOOKUP.fullmatch(cleaned_line) is not None
 
 
 def line_starts_with_pattern(line: str, label: str) -> bool:
