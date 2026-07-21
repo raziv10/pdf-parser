@@ -5,7 +5,7 @@ from config_loader import load_metric_config
 from normalize import normalize_metric_value
 
 
-CUSTOM = re.compile(
+CUSTOM_LOOKUP = re.compile(
     r"""
     [$€£]?                 # optional currency symbol
     \s*                    # spaces
@@ -39,7 +39,7 @@ def extract_metrics_from_lines(lines: list,current_index: int,label: str) -> Tup
     #If the metrics exists on the same line
     if labels >= 0:
         after_label = current_line[labels + len(label):]
-        same_line_match = CUSTOM.search(after_label)
+        same_line_match = CUSTOM_LOOKUP.search(after_label)
 
         if same_line_match:
             return same_line_match.group().strip(), current_line
@@ -49,7 +49,7 @@ def extract_metrics_from_lines(lines: list,current_index: int,label: str) -> Tup
 
     for next_line in next_lines:
         next_line_clean = clean_line(next_line)
-        next_line_match = CUSTOM.search(next_line_clean)
+        next_line_match = CUSTOM_LOOKUP.search(next_line_clean)
 
         if next_line_match:
             result = f"{current_line} {next_line_clean}"
@@ -80,6 +80,7 @@ def extract_metrics_from_page(text: str,source_file: str,page_number: int) -> li
         for metric_name, metric_def in metrics_config.items():
            
             patterns = metric_def.get("patterns", [])
+            patterns=sorted(patterns,key=len,reverse=True)
             metric_name = metric_def.get("metric_name", metric_name)
 
             for label in patterns:
@@ -121,5 +122,9 @@ def extract_metrics_from_page(text: str,source_file: str,page_number: int) -> li
                         "status": "EXTRACTED",
                     }
                 )
+                ## After successful find of the metrics stop it else it will result in duplicate
+                ## Example: Sales_Revenue -> Sales, Revenue it will try to map these 2 as different fileds.
+                ## With break it will stop in the first pattern match which is Sales_Revenue and skip Sales and Revenue.
+                break
 
     return results
