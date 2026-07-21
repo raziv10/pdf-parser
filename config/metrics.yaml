@@ -1,0 +1,78 @@
+metrics:
+  revenue:
+    display_name: Revenue
+    synonyms:
+      - service revenue
+      - sales revenue
+      - revenue
+      - total revenue
+    value_type: currency
+    preferred_unit: dollars
+
+  gross_profit:
+    display_name: Gross Profit
+    synonyms:
+      - gross profit
+    value_type: currency
+    preferred_unit: dollars
+
+  operating_income:
+    display_name: Operating Income
+    synonyms:
+      - operating income
+    value_type: currency
+    preferred_unit: dollars
+
+  pretax_income:
+    display_name: Pretax Income
+    synonyms:
+      - pretax income
+      - income before tax
+    value_type: currency
+    preferred_unit: dollars
+
+  net_income:
+    display_name: Net Income
+    synonyms:
+      - net income
+      - net earnings
+    value_type: currency
+    preferred_unit: dollars
+
+  cash:
+    display_name: Cash
+    synonyms:
+      - cash
+      - cash balance
+    value_type: currency
+    preferred_unit: dollars
+
+  total_current_assets:
+    display_name: Total Current Assets
+    synonyms:
+      - total current assets
+    value_type: currency
+    preferred_unit: dollars
+
+  total_assets:
+    display_name: Total Assets
+    synonyms:
+      - total assets
+    value_type: currency
+    preferred_unit: dollars
+
+  total_current_liabilities:
+    display_name: Total Current Liabilities
+    synonyms:
+      - total current liabilities
+    value_type: currency
+    preferred_unit: dollars
+
+  total_equity:
+    display_name: Total Equity
+    synonyms:
+      - total equity
+      - owners' equity
+      - stockholders' equity
+    value_type: currency
+    preferred_unit: dollars
