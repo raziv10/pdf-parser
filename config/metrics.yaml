@@ -2,77 +2,60 @@ metrics:
   revenue:
     metric_name: Revenue
     patterns:
-      - service revenue
-      - sales revenue
-      - revenue
-      - total revenue
+      - total recognized revenue
+      - recognized revenue
+      - quarterly revenue
+      - net revenue
+      - platform revenue
+      - gross transaction revenue
+      - total billings
     value_type: currency
-    preferred_unit: dollars
+    preferred_unit: millions
 
-  gross_profit:
-    metric_name: Gross Profit
+  arr:
+    metric_name: ARR
     patterns:
-      - gross profit
+      - contracted annual recurring revenue
+      - annual recurring revenue
+      - end-of-period arr
+      - contracted arr
+      - subscription arr
+      - arr
     value_type: currency
-    preferred_unit: dollars
+    preferred_unit: millions
 
-  operating_income:
-    metric_name: Operating Income
+  gross_margin:
+    metric_name: Gross Margin
     patterns:
-      - operating income
-    value_type: currency
-    preferred_unit: dollars
-
-  pretax_income:
-    metric_name: Pretax Income
-    patterns:
-      - pretax income
-      - income before tax
-    value_type: currency
-    preferred_unit: dollars
-
-  net_income:
-    metric_name: Net Income
-    patterns:
-      - net income
-      - net earnings
-    value_type: currency
-    preferred_unit: dollars
+      - gross margin
+    value_type: percentage
+    preferred_unit: percent
 
   cash:
-    metric_name: Cash
+    metric_name: Cash Balance
     patterns:
-      - cash
+      - cash & restricted cash
+      - cash & equivalents
       - cash balance
+      - cash
     value_type: currency
-    preferred_unit: dollars
+    preferred_unit: millions
 
-  total_current_assets:
-    metric_name: Total Current Assets
+  net_burn:
+    metric_name: Net Burn
     patterns:
-      - total current assets
+      - monthly net burn
+      - quarterly net burn
+      - monthly cash burn
+      - net burn
     value_type: currency
-    preferred_unit: dollars
+    preferred_unit: millions
 
-  total_assets:
-    metric_name: Total Assets
+  headcount:
+    metric_name: Headcount
     patterns:
-      - total assets
-    value_type: currency
-    preferred_unit: dollars
-
-  total_current_liabilities:
-    metric_name: Total Current Liabilities
-    patterns:
-      - total current liabilities
-    value_type: currency
-    preferred_unit: dollars
-
-  total_equity:
-    metric_name: Total Equity
-    patterns:
-      - total equity
-      - owners' equity
-      - stockholders' equity
-    value_type: currency
-    preferred_unit: dollars
+      - total headcount
+      - headcount
+      - fte
+    value_type: count
+    preferred_unit: count
