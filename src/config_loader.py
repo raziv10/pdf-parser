@@ -1,13 +1,18 @@
 from pathlib import Path
 import yaml
 
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+DEFAULT_CONFIG_PATH = PROJECT_ROOT / "config" / "metrics.yaml"
 
-def load_metric_config(config_path: str = "config/metrics.yaml") -> dict:
+def load_metric_config(config_path: str = None) -> dict:
     """
     Load business metrics from YAML file.
-        Input: YAML file path
+        Input: Default YAML file path
         Output: Dictionary of metrics
     """
+    if config_path is None:
+        config_path = DEFAULT_CONFIG_PATH
+
     path = Path(config_path)
 
     if not path.exists():

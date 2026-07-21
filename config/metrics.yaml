@@ -1,7 +1,7 @@
 metrics:
   revenue:
-    display_name: Revenue
-    synonyms:
+    metric_name: Revenue
+    patterns:
       - service revenue
       - sales revenue
       - revenue
@@ -10,67 +10,67 @@ metrics:
     preferred_unit: dollars
 
   gross_profit:
-    display_name: Gross Profit
-    synonyms:
+    metric_name: Gross Profit
+    patterns:
       - gross profit
     value_type: currency
     preferred_unit: dollars
 
   operating_income:
-    display_name: Operating Income
-    synonyms:
+    metric_name: Operating Income
+    patterns:
       - operating income
     value_type: currency
     preferred_unit: dollars
 
   pretax_income:
-    display_name: Pretax Income
-    synonyms:
+    metric_name: Pretax Income
+    patterns:
       - pretax income
       - income before tax
     value_type: currency
     preferred_unit: dollars
 
   net_income:
-    display_name: Net Income
-    synonyms:
+    metric_name: Net Income
+    patterns:
       - net income
       - net earnings
     value_type: currency
     preferred_unit: dollars
 
   cash:
-    display_name: Cash
-    synonyms:
+    metric_name: Cash
+    patterns:
       - cash
       - cash balance
     value_type: currency
     preferred_unit: dollars
 
   total_current_assets:
-    display_name: Total Current Assets
-    synonyms:
+    metric_name: Total Current Assets
+    patterns:
       - total current assets
     value_type: currency
     preferred_unit: dollars
 
   total_assets:
-    display_name: Total Assets
-    synonyms:
+    metric_name: Total Assets
+    patterns:
       - total assets
     value_type: currency
     preferred_unit: dollars
 
   total_current_liabilities:
-    display_name: Total Current Liabilities
-    synonyms:
+    metric_name: Total Current Liabilities
+    patterns:
       - total current liabilities
     value_type: currency
     preferred_unit: dollars
 
   total_equity:
-    display_name: Total Equity
-    synonyms:
+    metric_name: Total Equity
+    patterns:
       - total equity
       - owners' equity
       - stockholders' equity
