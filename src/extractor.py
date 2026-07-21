@@ -111,7 +111,6 @@ def extract_metrics_from_page(text: str,source_file: str,page_number: int) -> li
                         "source_file": source_file,
                         "page_number": page_number,
                         "metric_name": metric_name,
-                        "metric_name": metric_name,
                         "matched_label": label,
                         "value": value,
                         "metric_value": transform_metrics["metric_value"],
