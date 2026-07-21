@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local / sensitive data
+data/sample_pdfs/*.pdf
+data/*.pdf
+outputs/*.csv
+outputs/debug_text/
+.env
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
