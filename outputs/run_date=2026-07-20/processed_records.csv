@@ -1,0 +1,6 @@
+source_file,page_number,page_status,text_length,error_message
+Sample-Financial-Statements-1.pdf,1,TEXT_EXTRACTED,686,
+Sample-Financial-Statements-1.pdf,2,TEXT_EXTRACTED,745,
+Sample-Financial-Statements-1.pdf,3,TEXT_EXTRACTED,652,
+image.pdf,1,TEXT_EXTRACTED,613,
+image.pdf,2,LOW_TEXT_REVIEW,0,

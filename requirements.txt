@@ -2,4 +2,4 @@ pymupdf
 pdfplumber
 pandas
 rapidfuzz
-pyyamlgit 
+pyyaml

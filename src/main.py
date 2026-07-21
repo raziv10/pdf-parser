@@ -1,46 +1,72 @@
+from datetime import date
 from pathlib import Path
+
 import pandas as pd
 
 from pdf_reader import extract_pages_from_pdf
 from extractor import extract_metrics_from_page
 
 
-INPUT_DIR = Path("data/sample_pdfs")
-OUTPUT_DIR = Path("outputs")
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+
+INPUT_DIR = PROJECT_ROOT / "data" / "landing"
+OUTPUT_DIR = PROJECT_ROOT / "outputs"
+
+
+def write_csv_if_rows(rows: list, output_path: Path) -> None:
+    """
+    Write a CSV only when there are rows.
+    This avoids creating empty files when nothing was processed.
+    """
+    if not rows:
+        return
+
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+    pd.DataFrame(rows).to_csv(output_path, index=False)
+    print(f"Wrote {output_path}")
 
 
 def main() -> None:
-    OUTPUT_DIR.mkdir(exist_ok=True)
+    files = sorted(INPUT_DIR.glob("*.pdf"))
 
-    pdf_files = sorted(INPUT_DIR.glob("*.pdf"))
+    if not files:
+        print(f"No PDFs found in: {INPUT_DIR}")
+        return
 
-    all_pages = []
-    extracted_metrics = []
-    review_items = []
+    run_date = date.today().isoformat()
+    run_output_dir = OUTPUT_DIR / f"run_date={run_date}"
 
-    for pdf_file in pdf_files:
+    processing_records = []
+    metric_records = []
+    review_records = []
+
+    for pdf_file in files:
         print(f"Processing: {pdf_file.name}")
 
         pages = extract_pages_from_pdf(pdf_file)
-        all_pages.extend(pages)
 
         for page in pages:
-            page_status = page["page_status"]
+            processing_records.append(
+                {
+                    "source_file": page["source_file"],
+                    "page_number": page["page_number"],
+                    "page_status": page["page_status"],
+                    "text_length": page["text_length"],
+                    "error_message": page["error_message"]
+                }
+            )
 
-            # Only run metric extraction on pages where text extraction worked.
-            if page_status == "TEXT_EXTRACTED":
+            if page["page_status"] == "TEXT_EXTRACTED":
                 metrics = extract_metrics_from_page(
                     text=page["text"],
                     source_file=page["source_file"],
-                    page_number=page["page_number"],
-                    extraction_method=page["extraction_method"],
+                    page_number=page["page_number"]
                 )
 
-                extracted_metrics.extend(metrics)
+                metric_records.extend(metrics)
 
-                # If the page has text but no target metrics, send it to review.
                 if not metrics:
-                    review_items.append(
+                    review_records.append(
                         {
                             "source_file": page["source_file"],
                             "page_number": page["page_number"],
@@ -50,49 +76,32 @@ def main() -> None:
                     )
 
             else:
-                # Pages that need OCR, failed parsing, or have low text should not disappear silently.
-                review_items.append(
+                review_records.append(
                     {
                         "source_file": page["source_file"],
                         "page_number": page["page_number"],
-                        "reason": page_status,
+                        "reason": page["page_status"],
                         "suggested_action": "Review manually or add OCR fallback",
                     }
                 )
 
-    manifest_rows = []
-
-    for page in all_pages:
-        manifest_rows.append(
-            {
-                "source_file": page["source_file"],
-                "page_number": page["page_number"],
-                "page_status": page["page_status"],
-                "text_length": page["text_length"],
-                "extraction_method": page["extraction_method"],
-                "error_message": page["error_message"],
-            }
-        )
-
-    pd.DataFrame(manifest_rows).to_csv(
-        OUTPUT_DIR / "processing_manifest.csv",
-        index=False,
+    write_csv_if_rows(
+        processing_records,
+        run_output_dir / "processed_records.csv",
     )
 
-    pd.DataFrame(extracted_metrics).to_csv(
-        OUTPUT_DIR / "extracted_metrics.csv",
-        index=False,
+    write_csv_if_rows(
+        metric_records,
+        run_output_dir / "metrics_extracted.csv",
     )
 
-    pd.DataFrame(review_items).to_csv(
-        OUTPUT_DIR / "review_queue.csv",
-        index=False,
+    write_csv_if_rows(
+        review_records,
+        run_output_dir / "review_queue.csv",
     )
 
-    print(f"Processed {len(pdf_files)} PDFs")
-    print(f"Wrote {OUTPUT_DIR / 'processing_manifest.csv'}")
-    print(f"Wrote {OUTPUT_DIR / 'extracted_metrics.csv'}")
-    print(f"Wrote {OUTPUT_DIR / 'review_queue.csv'}")
+    print(f"Processed {len(files)} PDFs")
+    print(f"Output folder: {run_output_dir}")
 
 
 if __name__ == "__main__":

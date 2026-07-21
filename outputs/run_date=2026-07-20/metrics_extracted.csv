@@ -1,0 +1,26 @@
+source_file,page_number,metric_name,matched_label,value,metric_value,unit,currency,confidence,result_snippet,status
+Sample-Financial-Statements-1.pdf,1,Revenue,service revenue,"$2,750",2750.0,dollars,USD,0.75,"Service revenue $2,750",EXTRACTED
+Sample-Financial-Statements-1.pdf,1,Revenue,revenue,"$2,750",2750.0,dollars,USD,0.75,"Service revenue $2,750",EXTRACTED
+Sample-Financial-Statements-1.pdf,1,Operating Income,operating income,"1,390",1390.0,,,0.75,"Operating Income 1,390",EXTRACTED
+Sample-Financial-Statements-1.pdf,1,Pretax Income,pretax income,"1,350",1350.0,,,0.75,"Pretax income 1,350",EXTRACTED
+Sample-Financial-Statements-1.pdf,1,Net Income,net income,$945,945.0,dollars,USD,0.75,Net income $945,EXTRACTED
+Sample-Financial-Statements-1.pdf,1,Net Income,net income,945,945.0,,,0.75,Net income 945,EXTRACTED
+Sample-Financial-Statements-1.pdf,2,Revenue,sales revenue,"$6,875",6875.0,dollars,USD,0.75,"Sales revenue $6,875",EXTRACTED
+Sample-Financial-Statements-1.pdf,2,Revenue,revenue,"$6,875",6875.0,dollars,USD,0.75,"Sales revenue $6,875",EXTRACTED
+Sample-Financial-Statements-1.pdf,2,Gross Profit,gross profit,"$2,750",2750.0,dollars,USD,0.75,"Gross Profit $2,750",EXTRACTED
+Sample-Financial-Statements-1.pdf,2,Operating Income,operating income,"1,390",1390.0,,,0.75,"Operating Income 1,390",EXTRACTED
+Sample-Financial-Statements-1.pdf,2,Pretax Income,pretax income,"1,350",1350.0,,,0.75,"Pretax income 1,350",EXTRACTED
+Sample-Financial-Statements-1.pdf,2,Net Income,net income,$945,945.0,dollars,USD,0.75,Net income $945,EXTRACTED
+Sample-Financial-Statements-1.pdf,2,Net Income,net income,945,945.0,,,0.75,Net income 945,EXTRACTED
+Sample-Financial-Statements-1.pdf,3,Cash,cash,"$ 1,550",1550.0,dollars,USD,0.75,"Cash $ 1,550",EXTRACTED
+Sample-Financial-Statements-1.pdf,3,Total Current Assets,total current assets,"2,360",2360.0,,,0.75,"Total current assets 2,360",EXTRACTED
+Sample-Financial-Statements-1.pdf,3,Total Current Liabilities,total current liabilities,895,895.0,,,0.75,Total Current Liabilities 895,EXTRACTED
+Sample-Financial-Statements-1.pdf,3,Total Equity,total equity,"4,165",4165.0,,,0.75,"Total equity 4,165",EXTRACTED
+Sample-Financial-Statements-1.pdf,3,Total Assets,total assets,"$13,060",13060.0,dollars,USD,0.75,"Total assets $13,060",EXTRACTED
+Sample-Financial-Statements-1.pdf,3,Total Equity,owners' equity,"$13,060",13060.0,dollars,USD,0.75,"owners' equity $13,060",EXTRACTED
+image.pdf,1,Revenue,service revenue,"$2,750",2750.0,dollars,USD,0.85,"Service revenue $2,750",EXTRACTED
+image.pdf,1,Revenue,revenue,"$2,750",2750.0,dollars,USD,0.85,"Service revenue $2,750",EXTRACTED
+image.pdf,1,Operating Income,operating income,"1,390",1390.0,,,0.85,"Operating Income 1,390",EXTRACTED
+image.pdf,1,Pretax Income,pretax income,"1,350",1350.0,,,0.85,"Pretax income 1,350",EXTRACTED
+image.pdf,1,Net Income,net income,$945,945.0,dollars,USD,0.85,Net income $945,EXTRACTED
+image.pdf,1,Net Income,net income,945,945.0,,,0.85,Net income 945,EXTRACTED
