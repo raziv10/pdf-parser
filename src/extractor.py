@@ -122,7 +122,7 @@ def extract_periods_from_header_lines(lines: list,current_index: int) -> list:
         return []
 
     period_headers = []
-    next_lines = lines[current_index + 1: current_index + 4]
+    next_lines = lines[current_index + 1:]
 
     for next_line in next_lines:
         if is_period_only_line(next_line):
@@ -266,6 +266,33 @@ def extract_metrics_from_line(
 
             if values and is_table_like_row(line):
                 result = line
+
+                expected_values = len(active_periods) if active_periods else 1
+
+                # Sometimes the PDF gives the first value on the metric line
+                # and the remaining values on the next lines.
+                if len(values) < expected_values:
+                    missing_value_count = expected_values - len(values)
+                    result_lines = [line]
+
+                    next_lines = lines[current_index + 1: current_index + 1 + missing_value_count]
+
+                    for next_line in next_lines:
+                        next_line_clean = clean_line(next_line)
+
+                        if not is_value_only_line(next_line_clean):
+                            break
+
+                        next_values = extract_all_values(next_line_clean)
+
+                        if not next_values:
+                            break
+
+                        values.extend(next_values)
+                        result_lines.append(next_line_clean)
+
+                    result = " ".join(result_lines)
+
             else:
                 values, result = extract_metrics_from_lines(
                     lines=lines,
@@ -364,11 +391,7 @@ def extract_metrics_from_page(text: str,source_file: str,page_number: int) -> li
     for index, line in enumerate(lines):
         lower_line = line.lower()
 
-        if (
-            lower_line.startswith("period")
-            or lower_line.startswith("period ended")
-            or lower_line.startswith("quarter ended")
-        ):
+        if (lower_line.startswith("period") or lower_line.startswith("period ended") or lower_line.startswith("quarter ended")):
             page_period = extract_period_from_line(line)
 
         period_headers = extract_periods_from_header_lines(lines=lines,current_index=index)
